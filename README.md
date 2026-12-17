@@ -83,6 +83,11 @@ binaries (`os error 4551`); those failures are the host, not the format.
 
 ## Licence
 
-Not decided yet. See [LICENSE-PENDING.md](LICENSE-PENDING.md).
+Two licences, chosen so the **format stays maximally open** and the **code is maximally adoptable** — everybody can use werk, for anything, including in closed and commercial products:
+
+- **Code** (reference core, loaders, libraries, bindings, tools, plug-ins, harnesses) — **Apache-2.0** ([LICENSE](LICENSE)). Apache-2.0 carries an explicit patent grant from the authors, so adopting werk carries no patent risk.
+- **Specification & documents** (`spec/`, `MANIFESTO.md`, `WHITEPAPER.md`, `profiles/*`, `docs/`, `paper/`) — **CC-BY-4.0** ([LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt)), consistent with the open-access paper.
+
+Fixtures (CC0) and third-party vendored material keep their own terms — see [LICENSING.md](LICENSING.md).
 
 Gregor Hubert Max Koch · Ken Gamble — 2026

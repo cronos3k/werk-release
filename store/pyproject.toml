@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Format-aware content-addressed store for werk packages. The store is a cache, never the truth."
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "CC-BY-SA-4.0" }
+license = { text = "Apache-2.0" }
 authors = [{ name = "Gregor Hubert Max Koch" }]
 
 # Zero dependencies, deliberately. Law 1 forbids a promise about other
